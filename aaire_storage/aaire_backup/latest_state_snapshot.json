@@ -49,14 +49,14 @@
   },
   "performance_summary": {
     "total_tasks": 1,
-    "avg_latency_ms": 41.3,
+    "avg_latency_ms": 42.14,
     "all_traces": [
       {
         "task_name": "run_unified_kernel_task",
-        "latency_ms": 41.3,
+        "latency_ms": 42.14,
         "success": true,
         "error": null,
-        "timestamp": 1796628088.4622438
+        "timestamp": 1796694026.8071597
       }
     ]
   }
