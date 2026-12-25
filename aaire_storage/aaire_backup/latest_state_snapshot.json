@@ -1,7 +1,7 @@
 {
   "version": "AAIRE-v15.2-Ecosystem-With-AutoDocs",
   "os": "linux",
-  "latency_ms": 0.06,
+  "latency_ms": 0.07,
   "seal": {
     "scheme": "AAIRE-PublicSeal-v12",
     "pub_key": "2494ea82bb466553c5850f19",
@@ -49,14 +49,14 @@
   },
   "performance_summary": {
     "total_tasks": 1,
-    "avg_latency_ms": 24.94,
+    "avg_latency_ms": 48.5,
     "all_traces": [
       {
         "task_name": "run_unified_kernel_task",
-        "latency_ms": 24.94,
+        "latency_ms": 48.5,
         "success": true,
         "error": null,
-        "timestamp": 1798151884.0391643
+        "timestamp": 1798176232.2110233
       }
     ]
   }
